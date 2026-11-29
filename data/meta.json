@@ -1,25 +1,25 @@
 {
-  "hash": "847e2f68812567fc",
-  "updated": "2026-11-29T18:18:01.819Z",
+  "hash": "140c38b10b9122ff",
+  "updated": "2026-11-29T22:16:30.522Z",
   "season": 2026,
   "week": 12,
-  "through": "Weeks 1–11 plus 5 of 16 week 12 games",
+  "through": "Weeks 1–11 plus 11 of 16 week 12 games",
   "sources": {
     "Sleeper": {
       "ok": true,
-      "detail": "400 projections, 531 stat rows"
+      "detail": "398 projections, 534 stat rows"
     },
     "ESPN": {
       "ok": true,
-      "detail": "396 projections"
+      "detail": "395 projections"
     },
     "Sleeper player list": {
       "ok": true,
-      "detail": "692 rosters, refreshed today"
+      "detail": "692 rosters, saved copy from 2026-11-29"
     },
     "nflverse stats": {
       "ok": true,
-      "detail": "11684 player-weeks"
+      "detail": "12102 player-weeks"
     },
     "Next Gen Stats receiving": {
       "ok": true,
@@ -35,7 +35,7 @@
     },
     "Play-by-play": {
       "ok": true,
-      "detail": "10547 targets, 8780 carries"
+      "detail": "10883 targets, 9119 carries"
     },
     "FTN charting": {
       "ok": true,
@@ -55,7 +55,7 @@
     },
     "FantasyPros consensus": {
       "ok": true,
-      "detail": "548 players"
+      "detail": "538 players"
     },
     "FantasyPros rest of season": {
       "ok": true,
@@ -63,7 +63,7 @@
     },
     "CBS Sports": {
       "ok": true,
-      "detail": "427 projections, 192 expert rankings"
+      "detail": "426 projections, 192 expert rankings"
     },
     "Usage model (testing)": {
       "ok": true,
@@ -72,7 +72,7 @@
     },
     "Player news": {
       "ok": true,
-      "detail": "168 players with news, 318 of 332 stories with photos (ESPN 1635 articles scanned; ESPN 456, CBS Sports 16, Yahoo Sports 22, ProFootballTalk 18)"
+      "detail": "185 players with news, 363 of 377 stories with photos (ESPN 1636 articles scanned; ESPN 517, CBS Sports 17, Yahoo Sports 19, ProFootballTalk 19)"
     }
   }
 }
