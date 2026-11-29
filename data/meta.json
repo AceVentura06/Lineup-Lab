@@ -1,6 +1,6 @@
 {
-  "hash": "5bfa7e5b776b797a",
-  "updated": "2026-11-29T01:39:58.639Z",
+  "hash": "e55c2edcfc07f9c8",
+  "updated": "2026-11-29T09:27:32.764Z",
   "season": 2026,
   "week": 12,
   "through": "Weeks 1–11 plus 5 of 16 week 12 games",
@@ -43,7 +43,7 @@
     },
     "NFL injury reports": {
       "ok": true,
-      "detail": "352 entries for week 12"
+      "detail": "353 entries for week 12"
     },
     "Betting lines": {
       "ok": true,
@@ -72,7 +72,7 @@
     },
     "Player news": {
       "ok": true,
-      "detail": "176 players with news, 342 of 349 stories with photos (ESPN 1638 articles scanned; ESPN 465, CBS Sports 28, Yahoo Sports 32, ProFootballTalk 16)"
+      "detail": "176 players with news, 338 of 344 stories with photos (ESPN 1634 articles scanned; ESPN 458, CBS Sports 33, Yahoo Sports 31, ProFootballTalk 15)"
     }
   }
 }
