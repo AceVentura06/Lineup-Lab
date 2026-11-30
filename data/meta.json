@@ -1,13 +1,13 @@
 {
-  "hash": "ab5e01a0f202a3ea",
-  "updated": "2026-11-29T22:39:34.969Z",
+  "hash": "fa465ff4516f2d60",
+  "updated": "2026-11-30T00:48:28.031Z",
   "season": 2026,
   "week": 12,
-  "through": "Weeks 1–11 plus 11 of 16 week 12 games",
+  "through": "Weeks 1–11 plus 14 of 16 week 12 games",
   "sources": {
     "Sleeper": {
       "ok": true,
-      "detail": "398 projections, 534 stat rows"
+      "detail": "397 projections, 537 stat rows"
     },
     "ESPN": {
       "ok": true,
@@ -51,7 +51,7 @@
     },
     "Weather": {
       "ok": true,
-      "detail": "6 outdoor games forecast"
+      "detail": "1 outdoor games forecast"
     },
     "FantasyPros consensus": {
       "ok": true,
@@ -72,7 +72,7 @@
     },
     "Player news": {
       "ok": true,
-      "detail": "187 players with news, 365 of 380 stories with photos (ESPN 1636 articles scanned; ESPN 517, CBS Sports 17, Yahoo Sports 23, ProFootballTalk 17)"
+      "detail": "186 players with news, 377 of 386 stories with photos (ESPN 1638 articles scanned; ESPN 541, CBS Sports 13, Yahoo Sports 26, ProFootballTalk 21)"
     }
   }
 }
