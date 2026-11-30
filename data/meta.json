@@ -1,13 +1,13 @@
 {
-  "hash": "fa465ff4516f2d60",
-  "updated": "2026-11-30T00:48:28.031Z",
+  "hash": "cf6fff2b1ca5ad3c",
+  "updated": "2026-11-30T04:06:06.683Z",
   "season": 2026,
   "week": 12,
   "through": "Weeks 1–11 plus 14 of 16 week 12 games",
   "sources": {
     "Sleeper": {
       "ok": true,
-      "detail": "397 projections, 537 stat rows"
+      "detail": "397 projections, 536 stat rows"
     },
     "ESPN": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "nflverse stats": {
       "ok": true,
-      "detail": "12102 player-weeks"
+      "detail": "12309 player-weeks"
     },
     "Next Gen Stats receiving": {
       "ok": true,
@@ -35,7 +35,7 @@
     },
     "Play-by-play": {
       "ok": true,
-      "detail": "10883 targets, 9119 carries"
+      "detail": "11049 targets, 9293 carries"
     },
     "FTN charting": {
       "ok": true,
@@ -67,12 +67,12 @@
     },
     "Usage model (testing)": {
       "ok": true,
-      "detail": "546 players from 3519 expected-points rows",
+      "detail": "546 players from 3727 expected-points rows",
       "hidden": true
     },
     "Player news": {
       "ok": true,
-      "detail": "186 players with news, 377 of 386 stories with photos (ESPN 1638 articles scanned; ESPN 541, CBS Sports 13, Yahoo Sports 26, ProFootballTalk 21)"
+      "detail": "193 players with news, 380 of 392 stories with photos (ESPN 1640 articles scanned; ESPN 534, CBS Sports 16, Yahoo Sports 28, ProFootballTalk 19)"
     }
   }
 }
