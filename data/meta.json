@@ -1,25 +1,25 @@
 {
-  "hash": "bca0aad418c83693",
-  "updated": "2026-11-30T23:24:04.824Z",
+  "hash": "c47409ef81c3836b",
+  "updated": "2026-12-01T12:12:49.875Z",
   "season": 2026,
-  "week": 12,
-  "through": "Weeks 1–11 plus 15 of 16 week 12 games",
+  "week": 13,
+  "through": "Weeks 1–12",
   "sources": {
     "Sleeper": {
       "ok": true,
-      "detail": "395 projections, 536 stat rows"
+      "detail": "361 projections, 536 stat rows"
     },
     "ESPN": {
       "ok": true,
-      "detail": "395 projections"
+      "detail": "346 projections"
     },
     "Sleeper player list": {
       "ok": true,
-      "detail": "691 rosters, refreshed today"
+      "detail": "691 rosters, saved copy from 2026-11-30"
     },
     "nflverse stats": {
       "ok": true,
-      "detail": "12373 player-weeks"
+      "detail": "12445 player-weeks"
     },
     "Next Gen Stats receiving": {
       "ok": true,
@@ -35,7 +35,7 @@
     },
     "Play-by-play": {
       "ok": true,
-      "detail": "11100 targets, 9343 carries"
+      "detail": "11173 targets, 9387 carries"
     },
     "FTN charting": {
       "ok": true,
@@ -43,19 +43,19 @@
     },
     "NFL injury reports": {
       "ok": true,
-      "detail": "353 entries for week 12"
+      "detail": "no week 13 report yet (comes out Wednesday)"
     },
     "Betting lines": {
       "ok": true,
-      "detail": "16 week 12 games, 16 with lines"
+      "detail": "14 week 13 games, 14 with lines"
     },
     "Weather": {
-      "ok": false,
-      "detail": "fetch failed"
+      "ok": true,
+      "detail": "9 outdoor games forecast"
     },
     "FantasyPros consensus": {
       "ok": true,
-      "detail": "538 players"
+      "detail": "532 players (last week's rankings; this week's not posted yet)"
     },
     "FantasyPros rest of season": {
       "ok": true,
@@ -63,16 +63,16 @@
     },
     "CBS Sports": {
       "ok": true,
-      "detail": "426 projections, 192 expert rankings"
+      "detail": "414 projections, 192 expert rankings"
     },
     "Usage model (testing)": {
       "ok": true,
-      "detail": "546 players from 3745 expected-points rows",
+      "detail": "487 players from 3745 expected-points rows",
       "hidden": true
     },
     "Player news": {
       "ok": true,
-      "detail": "182 players with news, 360 of 371 stories with photos (ESPN 1640 articles scanned; ESPN 513, CBS Sports 23, Yahoo Sports 30, ProFootballTalk 22)"
+      "detail": "179 players with news, 358 of 361 stories with photos (ESPN 1640 articles scanned; ESPN 494, CBS Sports 22, Yahoo Sports 11, ProFootballTalk 19)"
     }
   }
 }
