@@ -1,6 +1,6 @@
 {
-  "hash": "be7b0a6b5cf0d8a8",
-  "updated": "2026-12-02T04:55:00.559Z",
+  "hash": "73cc7f7fdf721c38",
+  "updated": "2026-12-02T10:48:17.870Z",
   "season": 2026,
   "week": 13,
   "through": "Weeks 1–12",
@@ -15,7 +15,7 @@
     },
     "Sleeper player list": {
       "ok": true,
-      "detail": "691 rosters, refreshed today"
+      "detail": "691 rosters, saved copy from 2026-12-01"
     },
     "nflverse stats": {
       "ok": true,
@@ -39,11 +39,11 @@
     },
     "FTN charting": {
       "ok": true,
-      "detail": "30074 charted plays"
+      "detail": "30244 charted plays"
     },
     "NFL injury reports": {
       "ok": true,
-      "detail": "no week 13 report yet (comes out Wednesday)"
+      "detail": "23 entries for week 13"
     },
     "Betting lines": {
       "ok": true,
@@ -72,7 +72,7 @@
     },
     "Player news": {
       "ok": true,
-      "detail": "173 players with news, 348 of 355 stories with photos (ESPN 1633 articles scanned; ESPN 505, CBS Sports 15, Yahoo Sports 18, ProFootballTalk 11)"
+      "detail": "174 players with news, 350 of 357 stories with photos (ESPN 1633 articles scanned; ESPN 505, CBS Sports 15, Yahoo Sports 17, ProFootballTalk 11)"
     }
   }
 }
