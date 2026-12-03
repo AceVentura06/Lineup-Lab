@@ -1,13 +1,13 @@
 {
-  "hash": "73cc7f7fdf721c38",
-  "updated": "2026-12-02T10:48:17.870Z",
+  "hash": "ac0b2e35ac342548",
+  "updated": "2026-12-03T13:20:44.264Z",
   "season": 2026,
   "week": 13,
   "through": "Weeks 1–12",
   "sources": {
     "Sleeper": {
       "ok": true,
-      "detail": "361 projections, 536 stat rows"
+      "detail": "359 projections, 536 stat rows"
     },
     "ESPN": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "Sleeper player list": {
       "ok": true,
-      "detail": "691 rosters, saved copy from 2026-12-01"
+      "detail": "691 rosters, refreshed today"
     },
     "nflverse stats": {
       "ok": true,
@@ -23,15 +23,15 @@
     },
     "Next Gen Stats receiving": {
       "ok": true,
-      "detail": "123 players"
+      "detail": "110 players"
     },
     "Next Gen Stats rushing": {
       "ok": true,
-      "detail": "50 players"
+      "detail": "47 players"
     },
     "Next Gen Stats passing": {
       "ok": true,
-      "detail": "38 players"
+      "detail": "36 players"
     },
     "Play-by-play": {
       "ok": true,
@@ -43,7 +43,7 @@
     },
     "NFL injury reports": {
       "ok": true,
-      "detail": "23 entries for week 13"
+      "detail": "279 entries for week 13"
     },
     "Betting lines": {
       "ok": true,
@@ -55,7 +55,7 @@
     },
     "FantasyPros consensus": {
       "ok": true,
-      "detail": "532 players (last week's rankings; this week's not posted yet)"
+      "detail": "373 players"
     },
     "FantasyPros rest of season": {
       "ok": true,
@@ -63,7 +63,7 @@
     },
     "CBS Sports": {
       "ok": true,
-      "detail": "414 projections, 192 expert rankings"
+      "detail": "415 projections, 192 expert rankings"
     },
     "Usage model (testing)": {
       "ok": true,
@@ -72,7 +72,7 @@
     },
     "Player news": {
       "ok": true,
-      "detail": "174 players with news, 350 of 357 stories with photos (ESPN 1633 articles scanned; ESPN 505, CBS Sports 15, Yahoo Sports 17, ProFootballTalk 11)"
+      "detail": "188 players with news, 359 of 367 stories with photos (ESPN 1637 articles scanned; ESPN 490, CBS Sports 23, Yahoo Sports 18, ProFootballTalk 20)"
     }
   }
 }
