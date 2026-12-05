@@ -1,6 +1,6 @@
 {
-  "hash": "622c13f9741cb124",
-  "updated": "2026-12-05T00:11:15.625Z",
+  "hash": "1a000f3420cdd7af",
+  "updated": "2026-12-05T07:39:41.703Z",
   "season": 2026,
   "week": 13,
   "through": "Weeks 1–12 plus 1 of 14 week 13 games",
@@ -43,7 +43,7 @@
     },
     "NFL injury reports": {
       "ok": true,
-      "detail": "319 entries for week 13"
+      "detail": "348 entries for week 13"
     },
     "Betting lines": {
       "ok": true,
@@ -72,7 +72,7 @@
     },
     "Player news": {
       "ok": true,
-      "detail": "187 players with news, 356 of 369 stories with photos (ESPN 1649 articles scanned; ESPN 493, CBS Sports 23, Yahoo Sports 30, ProFootballTalk 28)"
+      "detail": "187 players with news, 361 of 371 stories with photos (ESPN 1649 articles scanned; ESPN 494, CBS Sports 24, Yahoo Sports 24, ProFootballTalk 27)"
     }
   }
 }
