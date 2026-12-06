@@ -1,17 +1,17 @@
 {
-  "hash": "9e8ecd595777a5fd",
-  "updated": "2026-12-05T22:51:06.843Z",
+  "hash": "f91a473d510992ee",
+  "updated": "2026-12-06T03:55:31.345Z",
   "season": 2026,
   "week": 13,
   "through": "Weeks 1–12 plus 1 of 14 week 13 games",
   "sources": {
     "Sleeper": {
       "ok": true,
-      "detail": "352 projections, 538 stat rows"
+      "detail": "355 projections, 538 stat rows"
     },
     "ESPN": {
       "ok": true,
-      "detail": "346 projections"
+      "detail": "348 projections"
     },
     "Sleeper player list": {
       "ok": true,
@@ -50,8 +50,8 @@
       "detail": "14 week 13 games, 14 with lines"
     },
     "Weather": {
-      "ok": false,
-      "detail": "HTTP 429 for https://api.open-meteo.com/v1/forecast"
+      "ok": true,
+      "detail": "9 outdoor games forecast"
     },
     "FantasyPros consensus": {
       "ok": true,
@@ -63,7 +63,7 @@
     },
     "CBS Sports": {
       "ok": true,
-      "detail": "409 projections, 192 expert rankings"
+      "detail": "407 projections, 192 expert rankings"
     },
     "Usage model (testing)": {
       "ok": true,
@@ -72,7 +72,7 @@
     },
     "Player news": {
       "ok": true,
-      "detail": "184 players with news, 347 of 357 stories with photos (ESPN 1650 articles scanned; ESPN 482, CBS Sports 27, Yahoo Sports 32, ProFootballTalk 19)"
+      "detail": "185 players with news, 347 of 357 stories with photos (ESPN 1648 articles scanned; ESPN 482, CBS Sports 29, Yahoo Sports 29, ProFootballTalk 19)"
     }
   }
 }
