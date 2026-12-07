@@ -1,4 +1,4 @@
-"""Draws the app icons and the link-preview card with the Route A mark (icons/route-a.svg).
+"""Draws the app icons and the link-preview card with the LL mark (icons/ll-mark.svg).
 
 Run by .github/workflows/art.yml, which downloads the site's fonts first.
 Locally:  FONT_DIR=/path/to/ttfs python3 scripts/art.py  (falls back to DejaVu so the layout can be checked).
@@ -10,8 +10,8 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONTS = os.environ.get('FONT_DIR', '/tmp/fonts')
-GRAPHITE, INK, ORANGE, TEAL, MUTED = '#111214', '#FAFAFA', '#EC4D25', '#2BCFCE', '#CDCDCF'
-SS = 4   # drawn at 4x and scaled down so curves and dots come out smooth
+GRAPHITE, INK, ORANGE, TEAL, MUTED, TICK = '#111214', '#FAFAFA', '#EC4D25', '#2BCFCE', '#CDCDCF', '#8E9198'
+SS = 4   # drawn at 4x and scaled down so the slanted edges come out smooth
 
 
 def font(name, size, fallback, axes=None):
@@ -30,68 +30,48 @@ DISPLAY = lambda s: font('Archivo-Italic.ttf', s, DJV + 'DejaVuSans-BoldOblique.
 BODY = lambda s: font('BarlowSemiCondensed-Regular.ttf', s, DJV + 'DejaVuSansCondensed.ttf')
 LABEL = lambda s: font('BarlowSemiCondensed-Bold.ttf', s, DJV + 'DejaVuSansCondensed-Bold.ttf')
 
-# Route A geometry, in the 100-unit box of icons/route-a.svg
-CURVE = [(18, 86), (40, 84), (62, 70), (76, 34)]
-ARROW = [(67.9, 35.8), (78.3, 28.0), (80.7, 40.8)]
-BALL, BALL_R, STROKE = (18, 86), 7, 6
-A_AT, A_SIZE = (46, 78), 70        # the A: centred on x=46, baseline y=78, font-size 70
-A_GAP = 0.1                        # extra space after the A in the wordmark, in em
+# LL mark geometry, in font units (1000 per em) with y up: two Archivo Italic Ls (wght 900, wdth 125)
+# on one baseline, read as a rising bar chart. Same shapes as icons/ll-mark.svg and the site header.
+# The short teal L's foot runs under the tall orange L, so the orange foot is the shared axis.
+TEAL_L = [(0, 0), (95, 540), (342, 540), (280.2, 189), (667.2, 189), (634, 0)]
+ORANGE_L = [(387, 0), (545.3, 900), (792.3, 900), (667.2, 189), (1113.2, 189), (1080, 0)]
+# y-axis scale: five ticks up the left side, slanted like the letters
+TICKS = [[(-230, 0), (-80, 0), (-69.8, 58), (-219.8, 58)],
+         [(-195.5, 196), (-45.5, 196), (-35.3, 254), (-185.3, 254)],
+         [(-156, 421), (-6, 421), (4.2, 479), (-145.8, 479)],
+         [(-116.4, 646), (33.6, 646), (43.8, 704), (-106.2, 704)],
+         [(-81.9, 842), (68.1, 842), (78.3, 900), (-71.7, 900)]]
+MARK_H = 900
+LEFT = {True: -230, False: 0}          # left edge with and without the scale
+WIDTH = {True: 1343.2, False: 1113.2}
 
 
-def bezier(p, n=400):
-    pts = []
-    for i in range(n + 1):
-        t = i / n
-        c = [(1 - t) ** 3, 3 * (1 - t) ** 2 * t, 3 * (1 - t) * t ** 2, t ** 3]
-        pts.append((sum(c[j] * p[j][0] for j in range(4)), sum(c[j] * p[j][1] for j in range(4))))
-    return pts
-
-
-def stroke(d, pts, w, fill):
-    """A polyline with round caps and joins."""
-    d.line(pts, fill=fill, width=round(w), joint='curve')
-    caps(d, pts, w, fill)
-
-
-def ribbon(d, pts, w, fill):
-    """A smooth curve as one filled outline with round caps. d.line leaves notches where hundreds
-    of short segments meet, so the route is drawn as a single polygon instead."""
-    left, right = [], []
-    for i, (x, y) in enumerate(pts):
-        (ax, ay), (bx, by) = pts[max(i - 1, 0)], pts[min(i + 1, len(pts) - 1)]
-        dx, dy = bx - ax, by - ay
-        n = (dx * dx + dy * dy) ** 0.5 or 1
-        nx, ny = -dy / n * w / 2, dx / n * w / 2
-        left.append((x + nx, y + ny))
-        right.append((x - nx, y - ny))
-    d.polygon(left + right[::-1], fill=fill)
-    caps(d, pts, w, fill)
-
-
-def caps(d, pts, w, fill):
-    for x, y in (pts[0], pts[-1]):
-        d.ellipse([x - w / 2, y - w / 2, x + w / 2, y + w / 2], fill=fill)
-
-
-def mark(im, x0, y0, s, letter=True):
-    """The Route A mark with its 100-unit box at (x0, y0), s px per unit. letter=False skips the A
-    (the card draws the A as part of the wordmark)."""
+def mark(im, x, y, h, scale=True):
+    """The LL mark with its top-left corner at (x, y) and its tall stem h px high.
+    scale=False drops the ticks (for sizes where they would blur)."""
     d = ImageDraw.Draw(im)
-    P = lambda u, v: (x0 + u * s, y0 + v * s)
-    if letter:
-        d.text(P(*A_AT), 'A', font=DISPLAY(round(A_SIZE * s)), fill=INK, anchor='ms')
-    curve = [P(*p) for p in bezier(CURVE)]
-    ribbon(d, curve, STROKE * s, TEAL)
-    stroke(d, [P(*p) for p in ARROW], STROKE * s, TEAL)
-    bx, by = P(*BALL)
-    d.ellipse([bx - BALL_R * s, by - BALL_R * s, bx + BALL_R * s, by + BALL_R * s], fill=ORANGE)
+    k = h / MARK_H
+    P = lambda pts: [(x + (u - LEFT[scale]) * k, y + (MARK_H - v) * k) for u, v in pts]
+    if scale:
+        for t in TICKS:
+            d.polygon(P(t), fill=TICK)
+    d.polygon(P(TEAL_L), fill=TEAL)
+    d.polygon(P(ORANGE_L), fill=ORANGE)
 
 
-def icon(out, pad=0.0):
-    """Full-bleed square icon (iOS and Android round the corners). pad keeps maskable icons inside the safe zone."""
+def mark_h(width, scale=True):
+    """The stem height that makes the mark `width` px wide."""
+    return width * MARK_H / WIDTH[scale]
+
+
+def icon(out, fill=0.70, scale=True):
+    """Full-bleed square icon (iOS and Android round the corners). fill is the mark's share of the width;
+    the maskable icon uses less so the mark stays inside the safe zone."""
     size = out * SS
     im = Image.new('RGB', (size, size), GRAPHITE)
-    mark(im, size * pad, size * pad, size * (1 - 2 * pad) / 100)
+    w = size * fill
+    h = mark_h(w, scale)
+    mark(im, (size - w) / 2, (size - h) / 2, h, scale)
     return im.resize((out, out), Image.LANCZOS)
 
 
@@ -111,17 +91,14 @@ def og():
     stripe = round(H * 0.07)
     d.rectangle([0, H - stripe, W, H], fill=ORANGE)
     d.rectangle([0, H - stripe - 3 * k, W, H - stripe], fill=TEAL)
-    # wordmark, sized to the width; the route rides on its A exactly as in the mark
-    # (A_GAP opens room after the A so the arrowhead clears the C, like the site's header)
-    x, size, word = 84 * k, 112 * k, 'CE LINEUP LAB'
-    width = lambda f: f.getlength('A') + A_GAP * f.size + f.getlength(word)
-    while width(DISPLAY(size)) > W - 2 * x:
+    # the mark, then the wordmark beside it with its baseline on the mark's shared axis
+    x, top, h = 84 * k, 70 * k, 150 * k
+    mark(im, x, top, h)
+    wx = x + WIDTH[True] * h / MARK_H + 40 * k
+    size, word = 92 * k, 'ACE LINEUP LAB'
+    while DISPLAY(size).getlength(word) > W - wx - 70 * k:
         size -= k
-    f, base = DISPLAY(size), 196 * k
-    d.text((x, base), 'A', font=f, fill=INK, anchor='ls')
-    d.text((x + f.getlength('A') + A_GAP * size, base), word, font=f, fill=INK, anchor='ls')
-    s = size / A_SIZE
-    mark(im, x + f.getlength('A') / 2 - A_AT[0] * s, base - A_AT[1] * s, s, letter=False)
+    d.text((wx, top + h), word, font=DISPLAY(size), fill=INK, anchor='ls')
     body = BODY(54 * k)
     d.text((x, 300 * k), 'Weekly fantasy football projections,', font=body, fill=MUTED)
     d.text((x, 366 * k), 'start/sit calls and waiver pickups.', font=body, fill=MUTED)
@@ -134,9 +111,9 @@ def main():
     os.makedirs(out, exist_ok=True)
     icon(512).save(os.path.join(out, 'icon-512.png'), optimize=True)
     icon(192).save(os.path.join(out, 'icon-192.png'), optimize=True)
-    icon(512, pad=0.14).save(os.path.join(out, 'maskable-512.png'), optimize=True)
+    icon(512, fill=0.56).save(os.path.join(out, 'maskable-512.png'), optimize=True)
     icon(180).save(os.path.join(out, 'apple-touch-icon.png'), optimize=True)
-    icon(64).save(os.path.join(out, 'favicon-64.png'), optimize=True)
+    icon(64, fill=0.80, scale=False).save(os.path.join(out, 'favicon-64.png'), optimize=True)   # ticks blur at tab size
     og().save(os.path.join(ROOT, 'og.png'), optimize=True)
     print('wrote icons/ and og.png')
 
