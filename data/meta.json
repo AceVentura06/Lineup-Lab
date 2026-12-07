@@ -1,6 +1,6 @@
 {
-  "hash": "c3fccf29a97e93c9",
-  "updated": "2026-12-07T07:02:04.736Z",
+  "hash": "456af90bfa00f521",
+  "updated": "2026-12-07T13:15:42.713Z",
   "season": 2026,
   "week": 13,
   "through": "Weeks 1–12 plus 13 of 14 week 13 games",
@@ -50,12 +50,12 @@
       "detail": "14 week 13 games, 14 with lines"
     },
     "Weather": {
-      "ok": true,
-      "detail": "1 outdoor games forecast"
+      "ok": false,
+      "detail": "HTTP 429 for https://api.open-meteo.com/v1/forecast"
     },
     "FantasyPros consensus": {
       "ok": true,
-      "detail": "489 players"
+      "detail": "487 players"
     },
     "FantasyPros rest of season": {
       "ok": true,
@@ -67,12 +67,12 @@
     },
     "Usage model (testing)": {
       "ok": true,
-      "detail": "487 players from 4020 expected-points rows",
+      "detail": "487 players from 4044 expected-points rows",
       "hidden": true
     },
     "Player news": {
       "ok": true,
-      "detail": "192 players with news, 372 of 387 stories with photos (ESPN 1647 articles scanned; ESPN 543, CBS Sports 18, Yahoo Sports 23, ProFootballTalk 20)"
+      "detail": "192 players with news, 375 of 382 stories with photos (ESPN 1648 articles scanned; ESPN 537, CBS Sports 19, Yahoo Sports 15, ProFootballTalk 18)"
     }
   }
 }
