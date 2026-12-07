@@ -1,6 +1,6 @@
 {
-  "hash": "456af90bfa00f521",
-  "updated": "2026-12-07T13:15:42.713Z",
+  "hash": "7211d69d53dae47b",
+  "updated": "2026-12-07T22:09:10.339Z",
   "season": 2026,
   "week": 13,
   "through": "Weeks 1–12 plus 13 of 14 week 13 games",
@@ -15,7 +15,7 @@
     },
     "Sleeper player list": {
       "ok": true,
-      "detail": "703 rosters, saved copy from 2026-12-06"
+      "detail": "700 rosters, refreshed today"
     },
     "nflverse stats": {
       "ok": true,
@@ -50,8 +50,8 @@
       "detail": "14 week 13 games, 14 with lines"
     },
     "Weather": {
-      "ok": false,
-      "detail": "HTTP 429 for https://api.open-meteo.com/v1/forecast"
+      "ok": true,
+      "detail": "1 outdoor games forecast"
     },
     "FantasyPros consensus": {
       "ok": true,
@@ -63,7 +63,7 @@
     },
     "CBS Sports": {
       "ok": true,
-      "detail": "398 projections, 192 expert rankings"
+      "detail": "399 projections, 192 expert rankings"
     },
     "Usage model (testing)": {
       "ok": true,
@@ -72,7 +72,7 @@
     },
     "Player news": {
       "ok": true,
-      "detail": "192 players with news, 375 of 382 stories with photos (ESPN 1648 articles scanned; ESPN 537, CBS Sports 19, Yahoo Sports 15, ProFootballTalk 18)"
+      "detail": "195 players with news, 375 of 379 stories with photos (ESPN 1650 articles scanned; ESPN 490, CBS Sports 19, Yahoo Sports 22, ProFootballTalk 15)"
     }
   }
 }
