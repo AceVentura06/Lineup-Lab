@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="22" fill="#111214"/>
+  <!-- LL mark: two Archivo Italic Ls (wght 900, wdth 125) on one baseline, read as a rising bar chart,
+       with a y-axis scale of five ticks. Mark units: 1000 per em; 900 = the tall stem. -->
+  <g transform="translate(25.96 25.52) scale(.0544)">
+    <g fill="#8E9198"><path d="M-230 900 -80 900 -69.8 842 -219.8 842Z"/><path d="M-195.5 704 -45.5 704 -35.3 646 -185.3 646Z"/><path d="M-156 479 -6 479 4.2 421 -145.8 421Z"/><path d="M-116.4 254 33.6 254 43.8 196 -106.2 196Z"/><path d="M-81.9 58 68.1 58 78.3 0 -71.7 0Z"/></g>
+    <path fill="#2BCFCE" d="M0 900 95 360 342 360 280.2 711 667.2 711 634 900Z"/>
+    <path fill="#EC4D25" d="M387 900 545.3 0 792.3 0 667.2 711 1113.2 711 1080 900Z"/>
+  </g>
+</svg>

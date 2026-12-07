@@ -27,7 +27,7 @@ Used weekly through the NFL season, heaviest Sunday morning before lineups lock.
 - ESPN data comes from an unofficial endpoint; the site must keep working with Sleeper alone.
 
 ## Brand Commitments
-Name: Ace Lineup Lab. Existing logo (Route A wordmark, app icons, link card) in `icons/` and `og.png`.
+Name: Ace Lineup Lab. Logo: the LL mark (two Archivo Italic Ls on one baseline, read as a rising bar chart; `icons/ll-mark.svg`), app icons and link card in `icons/` and `og.png`.
 
 ## Evidence on Hand
 Real, live data from 14 sources in `data/`. No testimonials, user counts or accuracy claims beyond what the site's own accuracy chart computes; do not invent any.
