@@ -1,6 +1,6 @@
 {
-  "hash": "2c8d831e8fa12305",
-  "updated": "2026-12-07T02:53:46.785Z",
+  "hash": "1f3f35dc660dd6fe",
+  "updated": "2026-12-07T04:09:24.703Z",
   "season": 2026,
   "week": 13,
   "through": "Weeks 1–12 plus 12 of 14 week 13 games",
@@ -67,12 +67,12 @@
     },
     "Usage model (testing)": {
       "ok": true,
-      "detail": "487 players from 3787 expected-points rows",
+      "detail": "487 players from 4020 expected-points rows",
       "hidden": true
     },
     "Player news": {
       "ok": true,
-      "detail": "192 players with news, 368 of 385 stories with photos (ESPN 1646 articles scanned; ESPN 543, CBS Sports 15, Yahoo Sports 22, ProFootballTalk 17)"
+      "detail": "191 players with news, 364 of 383 stories with photos (ESPN 1647 articles scanned; ESPN 542, CBS Sports 16, Yahoo Sports 29, ProFootballTalk 20)"
     }
   }
 }
