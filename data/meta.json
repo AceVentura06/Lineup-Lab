@@ -1,13 +1,13 @@
 {
-  "hash": "0ec96046e79940c3",
-  "updated": "2026-12-08T14:19:44.695Z",
+  "hash": "9c59725128969f8b",
+  "updated": "2026-12-08T19:43:36.943Z",
   "season": 2026,
   "week": 14,
   "through": "Weeks 1–13",
   "sources": {
     "Sleeper": {
       "ok": true,
-      "detail": "393 projections, 543 stat rows"
+      "detail": "395 projections, 543 stat rows"
     },
     "ESPN": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "Sleeper player list": {
       "ok": true,
-      "detail": "700 rosters, saved copy from 2026-12-07"
+      "detail": "701 rosters, refreshed today"
     },
     "nflverse stats": {
       "ok": true,
@@ -67,12 +67,12 @@
     },
     "Usage model (testing)": {
       "ok": true,
-      "detail": "525 players from 4044 expected-points rows",
+      "detail": "524 players from 4064 expected-points rows",
       "hidden": true
     },
     "Player news": {
       "ok": true,
-      "detail": "190 players with news, 373 of 375 stories with photos (ESPN 1650 articles scanned; ESPN 494, CBS Sports 20, Yahoo Sports 15, ProFootballTalk 11)"
+      "detail": "192 players with news, 381 of 381 stories with photos (ESPN 1650 articles scanned; ESPN 533, CBS Sports 10, Yahoo Sports 7, ProFootballTalk 8)"
     }
   }
 }
