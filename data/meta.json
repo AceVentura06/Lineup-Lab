@@ -1,21 +1,21 @@
 {
-  "hash": "c53cf3caf807992f",
-  "updated": "2026-12-11T09:42:36.231Z",
+  "hash": "0e4136c35bf1c4fa",
+  "updated": "2026-12-12T02:51:31.887Z",
   "season": 2026,
   "week": 14,
   "through": "Weeks 1–13 plus 1 of 15 week 14 games",
   "sources": {
     "Sleeper": {
       "ok": true,
-      "detail": "394 projections, 543 stat rows"
+      "detail": "390 projections, 543 stat rows"
     },
     "ESPN": {
       "ok": true,
-      "detail": "371 projections"
+      "detail": "372 projections"
     },
     "Sleeper player list": {
       "ok": true,
-      "detail": "703 rosters, saved copy from 2026-12-10"
+      "detail": "703 rosters, refreshed today"
     },
     "nflverse stats": {
       "ok": true,
@@ -43,7 +43,7 @@
     },
     "NFL injury reports": {
       "ok": true,
-      "detail": "305 entries for week 14"
+      "detail": "306 entries for week 14"
     },
     "Betting lines": {
       "ok": true,
@@ -55,11 +55,11 @@
     },
     "FantasyPros consensus": {
       "ok": true,
-      "detail": "392 players"
+      "detail": "540 players"
     },
     "FantasyPros rest of season": {
       "ok": true,
-      "detail": "465 players"
+      "detail": "450 players"
     },
     "CBS Sports": {
       "ok": true,
@@ -67,12 +67,12 @@
     },
     "Usage model (testing)": {
       "ok": true,
-      "detail": "524 players from 4064 expected-points rows",
+      "detail": "524 players from 4084 expected-points rows",
       "hidden": true
     },
     "Player news": {
       "ok": true,
-      "detail": "187 players with news, 334 of 343 stories with photos (ESPN 1647 articles scanned; ESPN 438, CBS Sports 24, Yahoo Sports 19, ProFootballTalk 17)"
+      "detail": "191 players with news, 363 of 369 stories with photos (ESPN 1649 articles scanned; ESPN 464, CBS Sports 19, Yahoo Sports 28, ProFootballTalk 20)"
     }
   }
 }
