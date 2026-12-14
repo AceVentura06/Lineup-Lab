@@ -1,6 +1,6 @@
 {
-  "hash": "5b94400678135829",
-  "updated": "2026-12-14T06:24:05.812Z",
+  "hash": "bab06773d5cd6ad8",
+  "updated": "2026-12-14T10:42:38.654Z",
   "season": 2026,
   "week": 14,
   "through": "Weeks 1–13 plus 14 of 15 week 14 games",
@@ -23,15 +23,15 @@
     },
     "Next Gen Stats receiving": {
       "ok": true,
-      "detail": "113 players"
+      "detail": "116 players"
     },
     "Next Gen Stats rushing": {
       "ok": true,
-      "detail": "45 players"
+      "detail": "47 players"
     },
     "Next Gen Stats passing": {
       "ok": true,
-      "detail": "37 players"
+      "detail": "38 players"
     },
     "Play-by-play": {
       "ok": true,
@@ -67,12 +67,12 @@
     },
     "Usage model (testing)": {
       "ok": true,
-      "detail": "524 players from 4084 expected-points rows",
+      "detail": "524 players from 4370 expected-points rows",
       "hidden": true
     },
     "Player news": {
       "ok": true,
-      "detail": "194 players with news, 360 of 368 stories with photos (ESPN 1648 articles scanned; ESPN 476, CBS Sports 8, Yahoo Sports 15, ProFootballTalk 19)"
+      "detail": "193 players with news, 357 of 366 stories with photos (ESPN 1648 articles scanned; ESPN 473, CBS Sports 8, Yahoo Sports 16, ProFootballTalk 17)"
     }
   }
 }
