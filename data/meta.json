@@ -1,6 +1,6 @@
 {
-  "hash": "8a4e378fb745dec7",
-  "updated": "2026-12-16T14:53:22.449Z",
+  "hash": "47c4438b46e37fe5",
+  "updated": "2026-12-16T22:37:35.869Z",
   "season": 2026,
   "week": 15,
   "through": "Weeks 1–14",
@@ -15,7 +15,7 @@
     },
     "Sleeper player list": {
       "ok": true,
-      "detail": "711 rosters, saved copy from 2026-12-15"
+      "detail": "711 rosters, refreshed today"
     },
     "nflverse stats": {
       "ok": true,
@@ -43,7 +43,7 @@
     },
     "NFL injury reports": {
       "ok": true,
-      "detail": "43 entries for week 15"
+      "detail": "56 entries for week 15"
     },
     "Betting lines": {
       "ok": true,
@@ -55,7 +55,7 @@
     },
     "FantasyPros consensus": {
       "ok": true,
-      "detail": "457 players"
+      "detail": "476 players"
     },
     "FantasyPros rest of season": {
       "ok": true,
@@ -72,7 +72,7 @@
     },
     "Player news": {
       "ok": true,
-      "detail": "166 players with news, 327 of 332 stories with photos (ESPN 1648 articles scanned; ESPN 428, CBS Sports 13, Yahoo Sports 22, ProFootballTalk 17)"
+      "detail": "170 players with news, 325 of 332 stories with photos (ESPN 1648 articles scanned; ESPN 416, CBS Sports 14, Yahoo Sports 26, ProFootballTalk 18)"
     }
   }
 }
