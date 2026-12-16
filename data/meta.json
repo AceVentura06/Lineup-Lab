@@ -1,21 +1,21 @@
 {
-  "hash": "904487a13c735bf4",
-  "updated": "2026-12-15T07:57:54.119Z",
+  "hash": "ca85d496689513c0",
+  "updated": "2026-12-16T03:06:56.108Z",
   "season": 2026,
-  "week": 14,
+  "week": 15,
   "through": "Weeks 1–14",
   "sources": {
     "Sleeper": {
       "ok": true,
-      "detail": "383 projections, 556 stat rows"
+      "detail": "416 projections, 556 stat rows"
     },
     "ESPN": {
       "ok": true,
-      "detail": "372 projections"
+      "detail": "399 projections"
     },
     "Sleeper player list": {
       "ok": true,
-      "detail": "710 rosters, refreshed today"
+      "detail": "711 rosters, refreshed today"
     },
     "nflverse stats": {
       "ok": true,
@@ -39,23 +39,23 @@
     },
     "FTN charting": {
       "ok": true,
-      "detail": "34267 charted plays"
+      "detail": "34931 charted plays"
     },
     "NFL injury reports": {
       "ok": true,
-      "detail": "329 entries for week 14"
+      "detail": "no week 15 report yet (comes out Wednesday)"
     },
     "Betting lines": {
       "ok": true,
-      "detail": "15 week 14 games, 15 with lines"
+      "detail": "16 week 15 games, 16 with lines"
     },
     "Weather": {
       "ok": true,
-      "detail": "0 outdoor games forecast"
+      "detail": "10 outdoor games forecast"
     },
     "FantasyPros consensus": {
       "ok": true,
-      "detail": "495 players"
+      "detail": "391 players"
     },
     "FantasyPros rest of season": {
       "ok": true,
@@ -63,16 +63,16 @@
     },
     "CBS Sports": {
       "ok": true,
-      "detail": "430 projections, 0 expert rankings (this week's rankings not posted yet)"
+      "detail": "430 projections, 192 expert rankings"
     },
     "Usage model (testing)": {
       "ok": true,
-      "detail": "524 players from 4370 expected-points rows",
+      "detail": "573 players from 4390 expected-points rows",
       "hidden": true
     },
     "Player news": {
       "ok": true,
-      "detail": "191 players with news, 347 of 359 stories with photos (ESPN 1648 articles scanned; ESPN 461, CBS Sports 9, Yahoo Sports 22, ProFootballTalk 14)"
+      "detail": "173 players with news, 331 of 337 stories with photos (ESPN 1648 articles scanned; ESPN 433, CBS Sports 12, Yahoo Sports 15, ProFootballTalk 11)"
     }
   }
 }
