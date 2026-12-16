@@ -1,6 +1,6 @@
 {
-  "hash": "ca85d496689513c0",
-  "updated": "2026-12-16T03:06:56.108Z",
+  "hash": "ad26d9f75a11d291",
+  "updated": "2026-12-16T03:43:01.549Z",
   "season": 2026,
   "week": 15,
   "through": "Weeks 1–14",
@@ -15,7 +15,7 @@
     },
     "Sleeper player list": {
       "ok": true,
-      "detail": "711 rosters, refreshed today"
+      "detail": "711 rosters, saved copy from 2026-12-15"
     },
     "nflverse stats": {
       "ok": true,
@@ -72,7 +72,7 @@
     },
     "Player news": {
       "ok": true,
-      "detail": "173 players with news, 331 of 337 stories with photos (ESPN 1648 articles scanned; ESPN 433, CBS Sports 12, Yahoo Sports 15, ProFootballTalk 11)"
+      "detail": "173 players with news, 331 of 337 stories with photos (ESPN 1648 articles scanned; ESPN 433, CBS Sports 12, Yahoo Sports 16, ProFootballTalk 11)"
     }
   }
 }
