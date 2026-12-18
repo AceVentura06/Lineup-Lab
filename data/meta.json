@@ -1,13 +1,13 @@
 {
-  "hash": "5ce4421283477a1b",
-  "updated": "2026-12-17T23:53:33.192Z",
+  "hash": "91ebc2694018f923",
+  "updated": "2026-12-18T05:16:07.376Z",
   "season": 2026,
   "week": 15,
-  "through": "Weeks 1–14",
+  "through": "Weeks 1–14 plus 1 of 16 week 15 games",
   "sources": {
     "Sleeper": {
       "ok": true,
-      "detail": "414 projections, 556 stat rows"
+      "detail": "413 projections, 556 stat rows"
     },
     "ESPN": {
       "ok": true,
@@ -50,8 +50,8 @@
       "detail": "16 week 15 games, 16 with lines"
     },
     "Weather": {
-      "ok": false,
-      "detail": "HTTP 429 for https://api.open-meteo.com/v1/forecast"
+      "ok": true,
+      "detail": "10 outdoor games forecast"
     },
     "FantasyPros consensus": {
       "ok": true,
@@ -59,7 +59,7 @@
     },
     "FantasyPros rest of season": {
       "ok": true,
-      "detail": "450 players"
+      "detail": "444 players"
     },
     "CBS Sports": {
       "ok": true,
@@ -72,7 +72,7 @@
     },
     "Player news": {
       "ok": true,
-      "detail": "168 players with news, 320 of 329 stories with photos (ESPN 1648 articles scanned; ESPN 417, CBS Sports 16, Yahoo Sports 29, ProFootballTalk 22)"
+      "detail": "168 players with news, 325 of 333 stories with photos (ESPN 1648 articles scanned; ESPN 413, CBS Sports 15, Yahoo Sports 20, ProFootballTalk 26)"
     }
   }
 }
