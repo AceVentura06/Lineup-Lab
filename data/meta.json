@@ -1,9 +1,9 @@
 {
-  "hash": "a812576d47d6cc17",
-  "updated": "2026-12-19T22:59:51.718Z",
+  "hash": "2fc418addb9665bc",
+  "updated": "2026-12-20T01:54:10.251Z",
   "season": 2026,
   "week": 15,
-  "through": "Weeks 1–14 plus 1 of 16 week 15 games",
+  "through": "Weeks 1–14 plus 2 of 16 week 15 games",
   "sources": {
     "Sleeper": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "ESPN": {
       "ok": true,
-      "detail": "397 projections"
+      "detail": "396 projections"
     },
     "Sleeper player list": {
       "ok": true,
@@ -51,7 +51,7 @@
     },
     "Weather": {
       "ok": true,
-      "detail": "10 outdoor games forecast"
+      "detail": "8 outdoor games forecast"
     },
     "FantasyPros consensus": {
       "ok": true,
@@ -72,7 +72,7 @@
     },
     "Player news": {
       "ok": true,
-      "detail": "178 players with news, 335 of 344 stories with photos (ESPN 1649 articles scanned; ESPN 443, CBS Sports 20, Yahoo Sports 21, ProFootballTalk 18)"
+      "detail": "175 players with news, 322 of 333 stories with photos (ESPN 1648 articles scanned; ESPN 438, CBS Sports 21, Yahoo Sports 21, ProFootballTalk 20)"
     }
   }
 }
