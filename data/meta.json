@@ -1,13 +1,13 @@
 {
-  "hash": "b2ddd8511d776923",
-  "updated": "2026-12-20T19:55:19.492Z",
+  "hash": "359de676abba895e",
+  "updated": "2026-12-20T19:59:45.074Z",
   "season": 2026,
   "week": 15,
   "through": "Weeks 1–14 plus 3 of 16 week 15 games",
   "sources": {
     "Sleeper": {
       "ok": true,
-      "detail": "406 projections, 560 stat rows"
+      "detail": "404 projections, 560 stat rows"
     },
     "ESPN": {
       "ok": true,
@@ -72,7 +72,7 @@
     },
     "Player news": {
       "ok": true,
-      "detail": "177 players with news, 331 of 342 stories with photos (ESPN 1649 articles scanned; ESPN 430, CBS Sports 16, Yahoo Sports 19, ProFootballTalk 19)"
+      "detail": "177 players with news, 331 of 344 stories with photos (ESPN 1649 articles scanned; ESPN 431, CBS Sports 16, Yahoo Sports 22, ProFootballTalk 19)"
     }
   }
 }
