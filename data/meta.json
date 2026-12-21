@@ -1,6 +1,6 @@
 {
-  "hash": "75d44a1a6f920ed6",
-  "updated": "2026-12-21T04:42:02.518Z",
+  "hash": "9767e8264a42cc46",
+  "updated": "2026-12-21T07:54:48.745Z",
   "season": 2026,
   "week": 15,
   "through": "Weeks 1–14 plus 15 of 16 week 15 games",
@@ -19,23 +19,23 @@
     },
     "nflverse stats": {
       "ok": true,
-      "detail": "15372 player-weeks"
+      "detail": "15436 player-weeks"
     },
     "Next Gen Stats receiving": {
       "ok": true,
-      "detail": "116 players"
+      "detail": "120 players"
     },
     "Next Gen Stats rushing": {
       "ok": true,
-      "detail": "46 players"
+      "detail": "47 players"
     },
     "Next Gen Stats passing": {
       "ok": true,
-      "detail": "36 players"
+      "detail": "39 players"
     },
     "Play-by-play": {
       "ok": true,
-      "detail": "13792 targets, 11690 carries"
+      "detail": "13860 targets, 11736 carries"
     },
     "FTN charting": {
       "ok": true,
@@ -67,12 +67,12 @@
     },
     "Usage model (testing)": {
       "ok": true,
-      "detail": "573 players from 4685 expected-points rows",
+      "detail": "573 players from 4704 expected-points rows",
       "hidden": true
     },
     "Player news": {
       "ok": true,
-      "detail": "184 players with news, 344 of 355 stories with photos (ESPN 1649 articles scanned; ESPN 442, CBS Sports 16, Yahoo Sports 21, ProFootballTalk 25)"
+      "detail": "183 players with news, 340 of 351 stories with photos (ESPN 1649 articles scanned; ESPN 443, CBS Sports 15, Yahoo Sports 20, ProFootballTalk 23)"
     }
   }
 }
