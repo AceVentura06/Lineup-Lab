@@ -1,17 +1,17 @@
 {
-  "hash": "10e740bd9e53aabe",
-  "updated": "2026-12-22T07:03:15.403Z",
+  "hash": "5762b0bc5f500a7d",
+  "updated": "2026-12-22T14:58:30.580Z",
   "season": 2026,
-  "week": 15,
+  "week": 16,
   "through": "Weeks 1–15",
   "sources": {
     "Sleeper": {
       "ok": true,
-      "detail": "398 projections, 562 stat rows"
+      "detail": "416 projections, 562 stat rows"
     },
     "ESPN": {
       "ok": true,
-      "detail": "395 projections"
+      "detail": "398 projections"
     },
     "Sleeper player list": {
       "ok": true,
@@ -43,19 +43,19 @@
     },
     "NFL injury reports": {
       "ok": true,
-      "detail": "354 entries for week 15"
+      "detail": "no week 16 report yet (comes out Wednesday)"
     },
     "Betting lines": {
       "ok": true,
-      "detail": "16 week 15 games, 16 with lines"
+      "detail": "16 week 16 games, 16 with lines"
     },
     "Weather": {
       "ok": true,
-      "detail": "0 outdoor games forecast"
+      "detail": "9 outdoor games forecast"
     },
     "FantasyPros consensus": {
       "ok": true,
-      "detail": "523 players"
+      "detail": "523 players (last week's rankings; this week's not posted yet)"
     },
     "FantasyPros rest of season": {
       "ok": true,
@@ -63,16 +63,16 @@
     },
     "CBS Sports": {
       "ok": true,
-      "detail": "430 projections, 0 expert rankings (this week's rankings not posted yet)"
+      "detail": "430 projections, 192 expert rankings"
     },
     "Usage model (testing)": {
       "ok": true,
-      "detail": "573 players from 4704 expected-points rows",
+      "detail": "576 players from 4725 expected-points rows",
       "hidden": true
     },
     "Player news": {
       "ok": true,
-      "detail": "193 players with news, 352 of 363 stories with photos (ESPN 1648 articles scanned; ESPN 439, CBS Sports 13, Yahoo Sports 29, ProFootballTalk 20)"
+      "detail": "193 players with news, 356 of 362 stories with photos (ESPN 1649 articles scanned; ESPN 427, CBS Sports 12, Yahoo Sports 19, ProFootballTalk 25)"
     }
   }
 }
