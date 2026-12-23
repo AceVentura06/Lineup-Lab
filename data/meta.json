@@ -1,6 +1,6 @@
 {
-  "hash": "3935ce6b7f8ee986",
-  "updated": "2026-12-23T01:21:47.802Z",
+  "hash": "dcc33ff4181e6a93",
+  "updated": "2026-12-23T07:51:23.616Z",
   "season": 2026,
   "week": 16,
   "through": "Weeks 1–15",
@@ -39,11 +39,11 @@
     },
     "FTN charting": {
       "ok": true,
-      "detail": "37583 charted plays"
+      "detail": "37762 charted plays"
     },
     "NFL injury reports": {
       "ok": true,
-      "detail": "no week 16 report yet (comes out Wednesday)"
+      "detail": "126 entries for week 16"
     },
     "Betting lines": {
       "ok": true,
@@ -72,7 +72,7 @@
     },
     "Player news": {
       "ok": true,
-      "detail": "179 players with news, 345 of 357 stories with photos (ESPN 1648 articles scanned; ESPN 441, CBS Sports 13, Yahoo Sports 22, ProFootballTalk 15)"
+      "detail": "179 players with news, 349 of 357 stories with photos (ESPN 1648 articles scanned; ESPN 436, CBS Sports 14, Yahoo Sports 20, ProFootballTalk 17)"
     }
   }
 }
