@@ -1,13 +1,13 @@
 {
-  "hash": "d4d6a32bd5d538ca",
-  "updated": "2026-12-25T08:06:54.050Z",
+  "hash": "0ff6be673f1dfbcc",
+  "updated": "2026-12-25T15:42:17.277Z",
   "season": 2026,
   "week": 16,
   "through": "Weeks 1–15 plus 1 of 16 week 16 games",
   "sources": {
     "Sleeper": {
       "ok": true,
-      "detail": "407 projections, 562 stat rows"
+      "detail": "408 projections, 562 stat rows"
     },
     "ESPN": {
       "ok": true,
@@ -55,7 +55,7 @@
     },
     "FantasyPros consensus": {
       "ok": true,
-      "detail": "530 players"
+      "detail": "558 players"
     },
     "FantasyPros rest of season": {
       "ok": true,
@@ -67,12 +67,12 @@
     },
     "Usage model (testing)": {
       "ok": true,
-      "detail": "576 players from 4725 expected-points rows",
+      "detail": "576 players from 4743 expected-points rows",
       "hidden": true
     },
     "Player news": {
       "ok": true,
-      "detail": "167 players with news, 312 of 328 stories with photos (ESPN 1648 articles scanned; ESPN 386, CBS Sports 13, Yahoo Sports 31, ProFootballTalk 17)"
+      "detail": "161 players with news, 307 of 312 stories with photos (ESPN 1650 articles scanned; ESPN 362, CBS Sports 15, Yahoo Sports 12, ProFootballTalk 15)"
     }
   }
 }
