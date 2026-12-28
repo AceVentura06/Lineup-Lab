@@ -1,9 +1,9 @@
 {
-  "hash": "e57a68d1ee722432",
-  "updated": "2026-12-27T23:48:31.792Z",
+  "hash": "e5bf387f12d1426c",
+  "updated": "2026-12-28T00:12:43.419Z",
   "season": 2026,
   "week": 16,
-  "through": "Weeks 1–15 plus 12 of 16 week 16 games",
+  "through": "Weeks 1–15 plus 13 of 16 week 16 games",
   "sources": {
     "Sleeper": {
       "ok": true,
@@ -51,7 +51,7 @@
     },
     "Weather": {
       "ok": true,
-      "detail": "5 outdoor games forecast"
+      "detail": "0 outdoor games forecast"
     },
     "FantasyPros consensus": {
       "ok": true,
@@ -72,7 +72,7 @@
     },
     "Player news": {
       "ok": true,
-      "detail": "182 players with news, 336 of 347 stories with photos (ESPN 1647 articles scanned; ESPN 438, CBS Sports 12, Yahoo Sports 19, ProFootballTalk 15)"
+      "detail": "183 players with news, 346 of 359 stories with photos (ESPN 1647 articles scanned; ESPN 458, CBS Sports 11, Yahoo Sports 19, ProFootballTalk 13)"
     }
   }
 }
