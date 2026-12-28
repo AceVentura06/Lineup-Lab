@@ -1,6 +1,6 @@
 {
-  "hash": "23d6e87721560e6b",
-  "updated": "2026-12-28T05:22:36.915Z",
+  "hash": "81a17aeaa1ac49c8",
+  "updated": "2026-12-28T06:18:37.868Z",
   "season": 2026,
   "week": 16,
   "through": "Weeks 1–15 plus 15 of 16 week 16 games",
@@ -19,7 +19,7 @@
     },
     "nflverse stats": {
       "ok": true,
-      "detail": "16466 player-weeks"
+      "detail": "16538 player-weeks"
     },
     "Next Gen Stats receiving": {
       "ok": true,
@@ -35,7 +35,7 @@
     },
     "Play-by-play": {
       "ok": true,
-      "detail": "14752 targets, 12571 carries"
+      "detail": "14816 targets, 12625 carries"
     },
     "FTN charting": {
       "ok": true,
@@ -72,7 +72,7 @@
     },
     "Player news": {
       "ok": true,
-      "detail": "182 players with news, 347 of 359 stories with photos (ESPN 1645 articles scanned; ESPN 447, CBS Sports 11, Yahoo Sports 24, ProFootballTalk 17)"
+      "detail": "182 players with news, 345 of 359 stories with photos (ESPN 1646 articles scanned; ESPN 446, CBS Sports 11, Yahoo Sports 25, ProFootballTalk 18)"
     }
   }
 }
