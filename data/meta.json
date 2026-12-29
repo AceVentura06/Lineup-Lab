@@ -1,17 +1,17 @@
 {
-  "hash": "a11f02f4633ab01d",
-  "updated": "2026-12-29T08:18:25.441Z",
+  "hash": "0448dd00392e5d9c",
+  "updated": "2026-12-29T15:56:19.531Z",
   "season": 2026,
-  "week": 16,
+  "week": 17,
   "through": "Weeks 1–16",
   "sources": {
     "Sleeper": {
       "ok": true,
-      "detail": "398 projections, 568 stat rows"
+      "detail": "411 projections, 568 stat rows"
     },
     "ESPN": {
       "ok": true,
-      "detail": "391 projections"
+      "detail": "399 projections"
     },
     "Sleeper player list": {
       "ok": true,
@@ -43,19 +43,19 @@
     },
     "NFL injury reports": {
       "ok": true,
-      "detail": "343 entries for week 16"
+      "detail": "no week 17 report yet (comes out Wednesday)"
     },
     "Betting lines": {
       "ok": true,
-      "detail": "16 week 16 games, 16 with lines"
+      "detail": "16 week 17 games, 16 with lines"
     },
     "Weather": {
       "ok": true,
-      "detail": "0 outdoor games forecast"
+      "detail": "12 outdoor games forecast"
     },
     "FantasyPros consensus": {
       "ok": true,
-      "detail": "523 players"
+      "detail": "363 players"
     },
     "FantasyPros rest of season": {
       "ok": true,
@@ -63,16 +63,16 @@
     },
     "CBS Sports": {
       "ok": true,
-      "detail": "432 projections, 0 expert rankings (this week's rankings not posted yet)"
+      "detail": "434 projections, 192 expert rankings"
     },
     "Usage model (testing)": {
       "ok": true,
-      "detail": "576 players from 5035 expected-points rows",
+      "detail": "586 players from 5055 expected-points rows",
       "hidden": true
     },
     "Player news": {
       "ok": true,
-      "detail": "182 players with news, 342 of 349 stories with photos (ESPN 1644 articles scanned; ESPN 433, CBS Sports 12, Yahoo Sports 23, ProFootballTalk 23)"
+      "detail": "179 players with news, 353 of 362 stories with photos (ESPN 1644 articles scanned; ESPN 445, CBS Sports 16, Yahoo Sports 21, ProFootballTalk 25)"
     }
   }
 }
