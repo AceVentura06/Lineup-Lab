@@ -1,13 +1,13 @@
 {
-  "hash": "ad319698deabf5b9",
-  "updated": "2026-12-29T01:06:41.104Z",
+  "hash": "a11f02f4633ab01d",
+  "updated": "2026-12-29T08:18:25.441Z",
   "season": 2026,
   "week": 16,
-  "through": "Weeks 1–15 plus 15 of 16 week 16 games",
+  "through": "Weeks 1–16",
   "sources": {
     "Sleeper": {
       "ok": true,
-      "detail": "398 projections, 566 stat rows"
+      "detail": "398 projections, 568 stat rows"
     },
     "ESPN": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "nflverse stats": {
       "ok": true,
-      "detail": "16538 player-weeks"
+      "detail": "16606 player-weeks"
     },
     "Next Gen Stats receiving": {
       "ok": true,
@@ -35,11 +35,11 @@
     },
     "Play-by-play": {
       "ok": true,
-      "detail": "14816 targets, 12625 carries"
+      "detail": "14879 targets, 12675 carries"
     },
     "FTN charting": {
       "ok": true,
-      "detail": "38438 charted plays"
+      "detail": "40282 charted plays"
     },
     "NFL injury reports": {
       "ok": true,
@@ -47,7 +47,7 @@
     },
     "Betting lines": {
       "ok": true,
-      "detail": "16 week 16 games, 15 with lines"
+      "detail": "16 week 16 games, 16 with lines"
     },
     "Weather": {
       "ok": true,
@@ -63,7 +63,7 @@
     },
     "CBS Sports": {
       "ok": true,
-      "detail": "429 projections, 192 expert rankings"
+      "detail": "432 projections, 0 expert rankings (this week's rankings not posted yet)"
     },
     "Usage model (testing)": {
       "ok": true,
@@ -72,7 +72,7 @@
     },
     "Player news": {
       "ok": true,
-      "detail": "183 players with news, 352 of 361 stories with photos (ESPN 1647 articles scanned; ESPN 454, CBS Sports 11, Yahoo Sports 21, ProFootballTalk 18)"
+      "detail": "182 players with news, 342 of 349 stories with photos (ESPN 1644 articles scanned; ESPN 433, CBS Sports 12, Yahoo Sports 23, ProFootballTalk 23)"
     }
   }
 }
