@@ -1,13 +1,13 @@
 {
-  "hash": "b48345c593bd89db",
-  "updated": "2026-12-29T22:27:08.357Z",
+  "hash": "f83458a1052d06c2",
+  "updated": "2026-12-30T03:00:21.809Z",
   "season": 2026,
   "week": 17,
   "through": "Weeks 1–16",
   "sources": {
     "Sleeper": {
       "ok": true,
-      "detail": "412 projections, 568 stat rows"
+      "detail": "411 projections, 568 stat rows"
     },
     "ESPN": {
       "ok": true,
@@ -63,7 +63,7 @@
     },
     "CBS Sports": {
       "ok": true,
-      "detail": "431 projections, 192 expert rankings"
+      "detail": "433 projections, 192 expert rankings"
     },
     "Usage model (testing)": {
       "ok": true,
@@ -72,7 +72,7 @@
     },
     "Player news": {
       "ok": true,
-      "detail": "177 players with news, 354 of 360 stories with photos (ESPN 1643 articles scanned; ESPN 469, CBS Sports 20, Yahoo Sports 14, ProFootballTalk 13)"
+      "detail": "179 players with news, 358 of 363 stories with photos (ESPN 1642 articles scanned; ESPN 468, CBS Sports 20, Yahoo Sports 20, ProFootballTalk 10)"
     }
   }
 }
