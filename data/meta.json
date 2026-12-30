@@ -1,6 +1,6 @@
 {
-  "hash": "f83458a1052d06c2",
-  "updated": "2026-12-30T03:00:21.809Z",
+  "hash": "de786b46cba723cf",
+  "updated": "2026-12-30T10:40:16.876Z",
   "season": 2026,
   "week": 17,
   "through": "Weeks 1–16",
@@ -43,7 +43,7 @@
     },
     "NFL injury reports": {
       "ok": true,
-      "detail": "no week 17 report yet (comes out Wednesday)"
+      "detail": "70 entries for week 17"
     },
     "Betting lines": {
       "ok": true,
@@ -55,7 +55,7 @@
     },
     "FantasyPros consensus": {
       "ok": true,
-      "detail": "386 players"
+      "detail": "387 players"
     },
     "FantasyPros rest of season": {
       "ok": true,
@@ -72,7 +72,7 @@
     },
     "Player news": {
       "ok": true,
-      "detail": "179 players with news, 358 of 363 stories with photos (ESPN 1642 articles scanned; ESPN 468, CBS Sports 20, Yahoo Sports 20, ProFootballTalk 10)"
+      "detail": "178 players with news, 355 of 361 stories with photos (ESPN 1641 articles scanned; ESPN 461, CBS Sports 21, Yahoo Sports 23, ProFootballTalk 11)"
     }
   }
 }
