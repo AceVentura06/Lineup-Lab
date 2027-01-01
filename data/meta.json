@@ -1,13 +1,13 @@
 {
-  "hash": "29da977aac548642",
-  "updated": "2027-01-01T01:23:20.546Z",
+  "hash": "b06125f76b65e988",
+  "updated": "2027-01-01T08:54:56.415Z",
   "season": 2026,
   "week": 17,
-  "through": "Weeks 1–16",
+  "through": "Weeks 1–16 plus 1 of 16 week 17 games",
   "sources": {
     "Sleeper": {
       "ok": true,
-      "detail": "410 projections, 568 stat rows"
+      "detail": "410 projections, 569 stat rows"
     },
     "ESPN": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "nflverse stats": {
       "ok": true,
-      "detail": "16610 player-weeks"
+      "detail": "16675 player-weeks"
     },
     "Next Gen Stats receiving": {
       "ok": true,
@@ -27,7 +27,7 @@
     },
     "Next Gen Stats rushing": {
       "ok": true,
-      "detail": "47 players"
+      "detail": "48 players"
     },
     "Next Gen Stats passing": {
       "ok": true,
@@ -35,7 +35,7 @@
     },
     "Play-by-play": {
       "ok": true,
-      "detail": "14888 targets, 12675 carries"
+      "detail": "14975 targets, 12717 carries"
     },
     "FTN charting": {
       "ok": true,
@@ -43,7 +43,7 @@
     },
     "NFL injury reports": {
       "ok": true,
-      "detail": "330 entries for week 17"
+      "detail": "371 entries for week 17"
     },
     "Betting lines": {
       "ok": true,
@@ -72,7 +72,7 @@
     },
     "Player news": {
       "ok": true,
-      "detail": "172 players with news, 330 of 337 stories with photos (ESPN 1647 articles scanned; ESPN 414, CBS Sports 14, Yahoo Sports 16, ProFootballTalk 17)"
+      "detail": "175 players with news, 334 of 343 stories with photos (ESPN 1646 articles scanned; ESPN 424, CBS Sports 14, Yahoo Sports 21, ProFootballTalk 25)"
     }
   }
 }
